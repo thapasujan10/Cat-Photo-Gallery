@@ -1,0 +1,39 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    background: gainsboro;
+    margin: 0;
+}
+header{
+    text-align: center;
+    color: rgb(238, 226, 193);
+    background: rgb(2, 27, 38);
+    font-family: Arial, sans-serif;
+    text-transform: uppercase;
+    padding: 40px;
+    border-bottom: 5px solid rgb(112, 97, 15);
+}
+.gallery{
+    max-width: 1400px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    margin: 0 auto;
+    padding: 20px 10px;
+}
+.gallery::after{
+    content: "";
+    width: 300px;
+}
+.gallery img{
+    width: 100%;
+    max-width: 300px;
+    height: 300px;
+    border-radius: 20px;
+    
+    object-fit: cover;
+}
